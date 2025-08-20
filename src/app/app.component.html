@@ -1,0 +1,44 @@
+<div class="container">
+  <h1>🎲 Random Integer Generator</h1>
+  
+  <button (click)="generateNumber()" class="btn primary">Generate</button>
+
+  <h2>Generated Numbers</h2>
+  <div class="table-wrapper">
+    <table class="styled-table">
+      <thead>
+        <tr><th>#</th><th>Value</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let num of pageNumbers; let i = index">
+          <td>{{ i + 1 + currentPage * pageSize }}</td>
+          <td>{{ num }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pagination-controls">
+    <button 
+      (click)="prevPage()" 
+      [disabled]="currentPage === 0"
+      class="btn secondary">⬅ Prev</button>
+      
+    <span class="page-info">Page {{ currentPage + 1 }}</span>
+    
+    <button 
+      (click)="nextPage()" 
+      [disabled]="(currentPage + 1) * pageSize >= numbers.length"
+      class="btn secondary">Next ➡</button>
+  </div>
+
+  <h2>📈 Latest 20 Numbers</h2>
+  <div class="chart-container">
+    <canvas
+      baseChart
+      [data]="chartData"
+      [options]="{ responsive: true }"
+      chartType="line">
+    </canvas>
+  </div>
+</div>

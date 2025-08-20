@@ -1,0 +1,61 @@
+{
+  "hash": "c91d7a94",
+  "configHash": "0afa6485",
+  "lockfileHash": "63f9c541",
+  "browserHash": "e9470d96",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+common@20.2.0_@angular+core@20.2.0_@angular+compiler@20.2.0_rxjs@7.8.2_zone.js@0.15.1__rxjs@7.8.2/node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "9fd87d9d",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+common@20.2.0_@angular+core@20.2.0_@angular+compiler@20.2.0_rxjs@7.8.2_zone.js@0.15.1__rxjs@7.8.2/node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "128ea9c9",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+core@20.2.0_@angular+compiler@20.2.0_rxjs@7.8.2_zone.js@0.15.1/node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "32b61156",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/.pnpm/@angular+platform-browser@20.2.0_@angular+common@20.2.0_@angular+core@20.2.0_@angular+c_a53fe94efa37d6dae3adc765eb3dbf1c/node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "70fdd730",
+      "needsInterop": false
+    },
+    "ng2-charts": {
+      "src": "../../../../../../node_modules/.pnpm/ng2-charts@8.0.0_@angular+cdk@20.2.0_@angular+common@20.2.0_@angular+core@20.2.0_@angul_f0e150749dd7e5676c9140c0a5af1d40/node_modules/ng2-charts/fesm2022/ng2-charts.mjs",
+      "file": "ng2-charts.js",
+      "fileHash": "55921a58",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/.pnpm/zone.js@0.15.1/node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "50f1ca24",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-B5T22VZA": {
+      "file": "chunk-B5T22VZA.js"
+    },
+    "chunk-W35AZ72R": {
+      "file": "chunk-W35AZ72R.js"
+    },
+    "chunk-2NZUPB3K": {
+      "file": "chunk-2NZUPB3K.js"
+    },
+    "chunk-L47FQBL4": {
+      "file": "chunk-L47FQBL4.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
+    }
+  }
+}
